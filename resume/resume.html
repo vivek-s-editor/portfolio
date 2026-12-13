@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vivek S · Resume</title>
+<!-- Source for Vivek_S_Resume.pdf. Export: Chrome headless print-to-pdf (see README). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono&display=swap">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font:8.2pt/1.42 Inter,sans-serif;color:#2c3038;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:inherit;text-decoration:none}
+.page{width:210mm;height:297mm;display:grid;grid-template-columns:69mm 1fr;overflow:hidden;position:relative}
+.page::before{content:"";position:absolute;left:0;right:0;top:0;height:2.2mm;background:#2d6aa3;z-index:2;width:69mm}
+
+/* sidebar */
+.side{background:#1c2533;color:#eef2f7;padding:10mm 7mm 6mm 7.5mm;display:flex;flex-direction:column;gap:3.2mm}
+.photo{width:29mm;height:29mm;border-radius:50%;object-fit:cover;border:1.4pt solid #8fb8de;padding:1.6pt;background:#1c2533;align-self:center}
+.sh{font-family:"Space Grotesk";font-weight:600;font-size:8pt;letter-spacing:.22em;color:#8fb8de;display:flex;align-items:center;gap:6pt;margin:0 0 2.2mm}
+.sh::after{content:"";flex:1;height:.6pt;background:#34445c}
+.sub{font-size:6.6pt;font-weight:600;letter-spacing:.16em;color:#a3afc2;margin:1.8mm 0 1.1mm}
+.contact{list-style:none;margin:0;padding:0;display:grid;gap:1.3mm;font-size:7.7pt}
+.contact li{display:flex;gap:6pt;align-items:center}
+.contact svg{width:8pt;height:8pt;flex:none;stroke:#a3afc2;fill:none;stroke-width:2}
+.contact a.u{border-bottom:.6pt solid #8fb8de}
+.chips{display:flex;flex-wrap:wrap;gap:3pt}
+.chip{background:#d6e5f5;color:#15233a;font-weight:500;font-size:7pt;padding:1.8pt 5.5pt;border-radius:3.7pt}
+.chip.k{background:#f2c14e;color:#1b2536;font-weight:700}
+.edu b{display:block;font-size:8.3pt;color:#fff;font-weight:600}
+.edu span{display:block;font-size:7.2pt;color:#a3afc2;margin-bottom:1.2mm}
+.edu .yr{font-family:"JetBrains Mono";font-size:7pt;color:#8fb8de;margin:0}
+
+/* main */
+.main{padding:10mm 9mm 7mm 10mm;display:flex;flex-direction:column}
+h1{font-family:"Space Grotesk";font-weight:700;font-size:28pt;line-height:1;margin:0;color:#1c2533;letter-spacing:-.01em}
+.title{font-family:"Space Grotesk";font-weight:500;font-size:11pt;color:#5a6475;margin:2.2mm 0 2.4mm}
+.avail{align-self:flex-start;display:inline-flex;align-items:center;gap:5pt;background:#e7f5ec;border:.7pt solid #a7d7b8;color:#17603a;font-weight:600;font-size:7.6pt;padding:2.2pt 8pt;border-radius:20pt}
+.avail i{width:5pt;height:5pt;border-radius:50%;background:#22a05a}
+.summary{border-left:2pt solid #2d6aa3;padding-left:3.6mm;margin:3mm 0 3.2mm;font-size:8.3pt;color:#353943}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:2.6mm;margin-bottom:3.8mm}
+.stat{background:#eef3f9;border-radius:4pt;padding:2.6mm 3.2mm}
+.stat b{display:block;font-family:"Space Grotesk";font-size:15pt;color:#2d6aa3;line-height:1.05}
+.stat span{font-size:7.1pt;color:#5a6475;line-height:1.3;display:block;margin-top:.6mm}
+.mh{font-family:"Space Grotesk";font-weight:700;font-size:10.5pt;letter-spacing:.16em;color:#1c2533;display:flex;align-items:center;gap:7pt;margin:0 0 2.6mm}
+.mh::before{content:"";width:2.4pt;height:11pt;background:#2d6aa3}
+.mh::after{content:"";flex:1;height:.6pt;background:#dfe5ee}
+.mh small{font-family:Inter;font-weight:500;font-size:7.2pt;letter-spacing:0;color:#5a6475}
+.jobs{position:relative;margin-left:1.6mm;padding-left:4.4mm;border-left:.8pt solid #c9d5e3;display:grid;gap:2.6mm;margin-bottom:3.8mm}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-6.25mm;top:1.2pt;width:6pt;height:6pt;border-radius:50%;background:#fff;border:1.3pt solid #2d6aa3}
+.job.now::before{background:#2d6aa3}
+.jt{display:flex;justify-content:space-between;align-items:baseline;gap:6pt}
+.jt b{font-size:9.4pt;color:#1c2533}
+.jt b span{font-weight:500;color:#5a6475}
+.date{font-family:"JetBrains Mono";font-size:7pt;color:#1c2533;background:#f2f3f5;padding:1pt 5pt;border-radius:3pt;white-space:nowrap}
+.loc{font-size:7.3pt;color:#5a6475;margin:.4mm 0 .8mm}
+.job ul{margin:0;padding-left:3.4mm;display:grid;gap:.5mm}
+.job li{font-size:7.9pt}
+.job li::marker{color:#2d6aa3}
+
+/* best work */
+.reel{display:flex;align-items:center;gap:3.4mm;background:#1c2533;color:#fff;border-radius:5pt;padding:2.8mm 3.4mm;margin-bottom:2.4mm}
+.reel .pl{width:9mm;height:9mm;border-radius:50%;background:#f2c14e;display:grid;place-items:center;flex:none}
+.reel .pl::after{content:"";border-left:7pt solid #1c2533;border-top:4.5pt solid transparent;border-bottom:4.5pt solid transparent;margin-left:2pt}
+.reel b{font-family:"Space Grotesk";font-size:10.5pt;display:block;color:#fff}
+.reel span{font-size:7.4pt;color:#a3afc2}
+.reel em{margin-left:auto;font-style:normal;font-family:"JetBrains Mono";font-size:7pt;color:#8fb8de;text-align:right}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm}
+.work{border:.7pt solid #dfe5ee;border-radius:4pt;padding:2mm 2.6mm}
+.work b{display:block;font-size:7.9pt;color:#1c2533;line-height:1.25}
+.work span{display:block;font-size:6.9pt;color:#5a6475;margin:.4mm 0 .6mm}
+.work em{font-style:normal;font-family:"JetBrains Mono";font-size:6.6pt;color:#2d6aa3}
+</style>
+</head>
+<body>
+<div class="page">
+  <aside class="side">
+    <img class="photo" src="../vivek-pro.jpg" alt="Vivek S">
+    <div>
+      <p class="sh">CONTACT</p>
+      <ul class="contact">
+        <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:viveksivan2015@gmail.com">viveksivan2015@gmail.com</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+918089467420">+91 80894 67420</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Thalayolaparambu, Kottayam, Kerala</li>
+        <li><svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg><a class="u" href="https://vivek-s-editor.netlify.app/#showreel">Watch showreel ↗</a></li>
+        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><a class="u" href="https://vivek-s-editor.netlify.app">vivek-s-editor.netlify.app ↗</a></li>
+        <li><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4"/></svg><a class="u" href="https://www.linkedin.com/in/vivek-s-92666b1b3/">LinkedIn ↗</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="sh">TOOLKIT</p>
+      <p class="sub">EDITING</p>
+      <div class="chips"><span class="chip k">Premiere Pro</span><span class="chip k">DaVinci Resolve</span><span class="chip k">Final Cut Pro</span></div>
+      <p class="sub">MOTION &amp; SUPPORTING</p>
+      <div class="chips"><span class="chip k">After Effects</span><span class="chip">EffectCraft</span><span class="chip">DaVinci Fusion</span><span class="chip">Adobe Animate</span><span class="chip">Photoshop</span></div>
+      <p class="sub">AI VIDEO &amp; WORKFLOW</p>
+      <div class="chips"><span class="chip">Kling</span><span class="chip">Google Veo</span><span class="chip">ElevenLabs</span><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">Gemini</span></div>
+    </div>
+    <div>
+      <p class="sh">EXPERTISE</p>
+      <p class="sub" style="margin-top:0">FORMATS</p>
+      <div class="chips"><span class="chip k">Reels &amp; Shorts</span><span class="chip k">Meta ad creative</span><span class="chip k">Podcasts</span><span class="chip k">Brand films</span><span class="chip">Wedding films</span><span class="chip">LMS video</span></div>
+      <p class="sub">MOTION GRAPHICS &amp; VFX</p>
+      <div class="chips"><span class="chip k">Motion graphics</span><span class="chip">Motion tracking</span><span class="chip">Green screen keying</span><span class="chip">Masking</span><span class="chip">Sky replacement</span><span class="chip">Text animation</span><span class="chip">2D animation</span></div>
+      <p class="sub">POST &amp; WORKFLOW</p>
+      <div class="chips"><span class="chip">Color grading</span><span class="chip">Sound design</span><span class="chip">AI video generation</span><span class="chip">Multi-camera editing</span><span class="chip">Hook &amp; pacing iteration</span><span class="chip">Drone footage</span></div>
+    </div>
+    <div class="edu">
+      <p class="sh">EDUCATION</p>
+      <p class="yr">2020 – 2023</p>
+      <b>BA Animation &amp; VFX</b><span>Yeldo Mar Baselios College, Kothamangalam</span>
+      <b>Higher Secondary (Class 12)</b><span>St. Ignatius HSS, Kanjiramattom</span>
+      <b>Secondary (Class 10)</b><span>SMSN HSS, Vaikom</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <h1>Vivek S</h1>
+    <p class="title">Video Editor &amp; Motion Graphics · Short-form, Long-form &amp; Ads</p>
+    <span class="avail"><i></i>Available to join immediately</span>
+    <p class="summary">Video editor with 3 years of experience across studios and freelance work: ads, podcasts, brand films, weddings and social content. Strong in Premiere Pro and DaVinci Resolve, with retention-driven pacing and clean transitions. Also works in motion graphics and compositing (tracking, sky replacement, keying, masking) and in AI video with Kling, Google Veo and ElevenLabs.</p>
+    <div class="stats">
+      <div class="stat"><b>3 yrs</b><span>professional editing, studio &amp; freelance</span></div>
+      <div class="stat"><b>13</b><span>concurrent client accounts managed</span></div>
+      <div class="stat"><b>24 hr</b><span>same-day &amp; next-day turnarounds</span></div>
+    </div>
+
+    <p class="mh">EXPERIENCE</p>
+    <div class="jobs">
+      <div class="job now">
+        <div class="jt"><b>Freelance Video Editor</b><span class="date">09/2026 – Present</span></div>
+        <p class="loc">Remote</p>
+        <ul>
+          <li>Edits Meta ads, Reels and brand videos for agencies and direct clients.</li>
+          <li>Produces AI-assisted video with Kling, Google Veo, ElevenLabs and Claude, including a 3D app explainer and promo edits.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="jt"><b>Video Editor <span>· Hat Innovations</span></b><span class="date">07/2025 – 08/2026</span></div>
+        <p class="loc">Edappally, Kochi, Kerala</p>
+        <ul>
+          <li>Managed up to 13 concurrent client accounts across medical, insurance, construction, clothing and nutrition: Reels, Shorts, podcast cuts and paid ad creative.</li>
+          <li>Cut full-length podcasts into episode masters plus clip variants optimised per platform.</li>
+          <li>Produced Meta ad creative, iterating on hooks and pacing from campaign feedback.</li>
+          <li>Used AI tools (ElevenLabs, ChatGPT, Claude, Gemini) for transcription, voiceover and rough-cut assembly.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="jt"><b>Video Editor <span>· Wonders On Web</span></b><span class="date">08/2024 – 04/2025</span></div>
+        <p class="loc">Kochi, Kerala</p>
+        <ul>
+          <li>Edited branded content for Cradiac Media, Lilfoot Kids, BicycleKart and Zparrows Weddings.</li>
+          <li>Delivered wedding films, highlight reels, YouTube Shorts and ads from multi-camera footage.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="jt"><b>Video Editor <span>· MagicMotionMedia</span></b><span class="date">01/2024 – 05/2024</span></div>
+        <p class="loc">Kothamangalam, Kerala</p>
+        <ul><li>Edited wedding films in Premiere Pro and Final Cut Pro from multi-camera and drone footage.</li></ul>
+      </div>
+      <div class="job">
+        <div class="jt"><b>Animation Intern <span>· NicholsonZ</span></b><span class="date">04/2022 – 05/2022</span></div>
+        <ul><li>Created 2D animations in Adobe Animate: character, object and text animation.</li></ul>
+      </div>
+    </div>
+
+    <p class="mh">BEST WORK <small>click any item to watch</small></p>
+    <a class="reel" href="https://vivek-s-editor.netlify.app/#showreel">
+      <span class="pl"></span>
+      <span><b>Showreel 2026</b><span>Ads, brand films, Reels and VFX in 38 seconds</span></span>
+      <em>Watch ↗</em>
+    </a>
+    <div class="works">
+      <a class="work" href="https://drive.google.com/file/d/1PYEINyPS9L-zvoAsjhKrdVsyKOQSKbUs/view"><b>Eight Times Eight</b><span>Shark Tank feature reel</span><em>Watch ↗</em></a>
+      <a class="work" href="https://drive.google.com/file/d/1unA1tX4Aw0EabKyb-g4KlfCNomMBDLXX/view"><b>Dhathri · Myactin film</b><span>Film, graded in Resolve</span><em>Watch ↗</em></a>
+      <a class="work" href="https://drive.google.com/file/d/10wxQlACs4DILBtCnEILDhzYY9qikleM8/view"><b>Lilfoot · Maternity film</b><span>Brand film for a kids' brand</span><em>Watch ↗</em></a>
+      <a class="work" href="https://drive.google.com/file/d/1mV81PSgJvtVW0gDrgBT6Je6OnA6tAUq-/view"><b>Dhathri · Brand ad</b><span>Meta ad, Ayurveda product</span><em>Watch ↗</em></a>
+      <a class="work" href="https://vivek-s-editor.netlify.app/videos/zerozilla-behind-an-app.mp4"><b>Zerozilla · App explainer</b><span>3D, built with Claude Code</span><em>Watch ↗</em></a>
+      <a class="work" href="https://vivek-s-editor.netlify.app/#work"><b>Full portfolio</b><span>37 projects across 16 brands</span><em>View all ↗</em></a>
+    </div>
+  </main>
+</div>
+</body>
+</html>

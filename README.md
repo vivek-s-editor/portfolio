@@ -17,3 +17,12 @@ Netlify → Add new site → Import an existing project → GitHub → `portfoli
 4. Refresh the site. The published sheet can take up to 5 minutes to update.
 
 If a card says "Preview unavailable", the Drive file isn't shared as "Anyone with the link".
+
+## Update the resume
+The resume is built from `resume/resume.html`. Edit it, then export the PDF with Chrome:
+
+```
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf=Vivek_S_Resume.pdf "file://$PWD/resume/resume.html"
+```
+
+`https://vivek-s-editor.netlify.app/#showreel` opens the site with the showreel playing.
